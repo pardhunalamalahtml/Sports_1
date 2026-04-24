@@ -1,0 +1,328 @@
+header
+      {
+        position:fixed;
+        top:0;
+        left:8px;
+        right:8px;
+        z-index:200;
+        vertical-align:center;
+        background: linear-gradient(135deg,#B33C86, #190E4F); 
+        color:white;
+        height:80px;
+        font-family:Ubuntu,Arial;
+        align-items:center;
+      }
+      .photo-1
+      {
+        width:40px;
+        height:40px;
+        border-radius:20px;
+        object-fit:cover;
+      }
+      .one
+      {
+        display:flex;
+        height:80px;
+        align-items:center;
+        justify-content:space-between;     
+      }
+      .two
+      {
+        display:flex;
+        margin-left:40px;
+        align-items:center;
+      }
+      .five
+      {
+        display:flex;
+        flex-direction:column;
+      }
+      .three
+      {
+        border:none;
+        color:white;
+        font-size:20px;
+        margin:0px;
+        font-weight:bold;
+      }
+      .four
+      {
+        border:none;
+        color:white;
+        font-size:15px;
+        margin:0;
+        padding:0;
+        margin-left:5px;
+        text-align:left;
+      }
+      .six
+      {
+        flex:3fr;
+        margin-right:100px;
+        display:flex;
+        align-items:center;
+      }
+      .six a
+      {
+        text-decoration:none;
+      }
+      .span
+      {
+        
+        margin-right:20px;
+        background:linear-gradient(90deg,#8E443D, #CB9173);
+        color:white;
+        padding:12px 25px;
+        font-size:20px;
+        font-weight:600;
+        border:none;
+        border-radius:25px;
+        font-size:16px;
+        cursor:pointer;
+        transition:0.3s ease;
+        box-shadow:0 4px 10px rgba(0,0,0,0.2);
+
+      }
+      .six a{
+        font-size:16px;
+        font-family:Roboto,Arial;
+      }
+      .seven
+      {
+        margin-right:20px;
+        background:linear-gradient(90deg,#8E443D, #CB9173);
+        color:white;
+        padding:12px 25px;
+        font-size:16px;
+        font-weight:600;
+        border:none;
+        border-radius:25px;
+        font-size:16px;
+        cursor:pointer;
+        transition:0.3s ease;
+        box-shadow:0 4px 10px rgba(0,0,0,0.2);
+      }
+      .seven:hover
+      {
+        transform:scale(1.05);
+        box-shadow:0 6px 15px rgba(0,0,0,0.3);
+      }
+      .seven:active
+      {
+        transform:scale(0.95);
+      }
+    .bod
+    {
+      padding-top:60px;
+      background-color:rgb(229, 229, 229);
+    }
+    .main
+    {
+      display:grid;
+      margin-left:40px;
+      margin-right:40px;
+    }
+    .first
+    {
+      display:flex;
+      border-bottom: 1px solid gray;
+    }
+    .one-1
+    {
+      color:rgb(0, 0, 118);
+      font-family:Ubuntu,Arial;
+      font-size:23px;
+      font-weight:bold;
+      margin-top:40px;
+      margin-bottom: 3px;
+    }
+    .two-2
+    {
+      margin:20px 0;
+      padding:10px 20px;
+      width:100;
+      background-color:white;
+      display:flex;
+      justify-content: space-between;
+      border-radius:4px;
+      box-shadow: 4px 4px 8px rgba(0,0,0,0.5);
+    }
+    .name
+    {
+      display:inline-block;
+    }
+    .team-name
+    {
+      color:rgb(0, 0, 118);
+      font-family:Ubuntu,Arial;
+      font-size:24px;
+      margin:0;
+    }
+    button:hover
+    {
+      box-shadow:4px 4px 7px #444444;
+    }
+    button:active
+    {
+      color:#334195;
+    }
+    .venue
+    {
+      display:inline-block;
+      border-bottom: 1px solid gray;
+    }
+    .time
+    {
+      color:rgb(0, 0, 118);
+      font-family:Ubuntu,Arial;
+      font-size: 16px;
+      width: 210px;
+      margin-bottom:0;
+      font-family:600;
+
+    }
+    .stadium
+    {
+      color:rgb(27, 27, 224);
+      font-family:Ubuntu,Arial;
+      font-size: 17px;
+      font-weight:500;
+      width: 210px;
+      margin-bottom:0;
+      margin-top:2px;
+    }
+    .details-bton
+    {
+      background-color:rgb(68, 68, 222);
+      color:white;
+      margin-top: 10px;
+      border:none;
+      padding: 12px 32px;
+      border-radius: 4px;
+      font-family:Ubuntu,Arial;
+      font-size:16px;
+      transition:box-shadow 0.15s;
+    }
+    .details-bton:hover
+    {
+      cursor:pointer;
+    }
+    .vs-image
+    {
+      width:250px;
+    }
+     footer
+      {
+        display:flex;
+        background: linear-gradient(120deg,#2A0F4D,#0F044C);
+        height:300px;
+        box-shadow:0 -4px 12px rgba(0,0,0,0.25);
+      }
+      .sports
+      {
+        margin-left:10px;
+      }
+      .total
+      {
+        z-index:200;
+        align-items:center;
+        margin-left:30px;
+        margin-right:20px;
+        margin-top:40px;
+        display:flex;
+        flex-direction:row;
+        justify-content:space-between;
+        flex:1fr 1fr 1fr;
+      }
+      .g-5
+      {
+        color:white;
+        display:flex;
+        justify-content:start;
+      }
+      .text
+      {
+        display:flex;
+      }
+      .f-12
+      {
+        margin:0px;
+        display:flex;
+        justify-content:center;
+      }
+      .ff
+      {
+        flex:1;
+        align-items:center;
+        color:white;
+        display:flex;
+        flex-direction:column;
+        font-family:Ubuntu,Arial;
+      }
+      .innerf-14 p
+      {
+        display:inline-block;
+      }
+      .f-14
+      {
+        font-family:Ubuntu,Arial;
+        align-items:center;
+        padding-left:100px;
+        flex:1;
+        color:white;
+        display:flex;
+        justify-content:center;
+        flex-direction:column;
+      }
+      .innerf-14
+      {
+        display:flex;
+        justify-content:center;
+        flex-direction:column;
+      }
+      .f-15
+      {
+        font-family:Ubuntu,Arial;
+        flex:1;
+        color:white;
+        display:flex;
+        margin:0px;
+        align-items:center;
+        justify-content:start;
+        flex-direction:column;
+      }
+      .quick
+      {
+       font-family:Ubuntu,Arial;
+        font-size:20px;
+      }
+      .h-1,.h-2,.h-3,.h-4
+      {
+        padding:5px 0px;
+        text-decoration:none;
+        color:white;
+      }
+      .h-3
+      {
+        margin:0px;
+      }
+      .f-15 p
+      {
+        margin:5px;
+      }
+      .f-20
+      {
+        padding-left:30px;
+        padding-right:30px;
+        height:60px;
+        display:flex;
+        align-items:center;
+        justify-content:space-between;
+        color:white;
+        font-family:Ubuntu,Arial;
+        background:linear-gradient(90deg,#0E0E52,#150578);
+      }
+      .c-1
+      {
+        z-index:100;
+      }

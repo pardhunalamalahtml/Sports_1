@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Match Details</title>
+    <style>
+        body
+        {
+            margin:0;
+            font-family: Arial, sans-serif;
+            background:#f5f5f5;
+        }
+
+        header
+        {
+            background: linear-gradient(135deg,#B33C86,#190E4F);
+            color:white;
+            padding:20px;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+        }
+
+        .title
+        {
+            font-size:24px;
+            font-weight:bold;
+        }
+
+        .container
+        {
+            display:flex;
+            justify-content:center;
+            flex-direction:column;
+            width:80%;
+            margin:40px auto;
+            background:white;
+            padding:30px;
+            border-radius:10px;
+            box-shadow:0px 4px 10px rgba(0,0,0,0.2);
+        }
+
+        .match-name
+        {
+            font-size:30px;
+            color:#190E4F;
+            margin-bottom:15px;
+        }
+
+        .details
+        {
+            font-size:20px;
+            margin-bottom:10px;
+        }
+
+        .back-btn
+        {
+            margin-top:20px;
+            padding:10px 20px;
+            border:none;
+            border-radius:6px;
+            background:#4b49d1;
+            color:white;
+            cursor:pointer;
+            font-size:18px;
+            width:300px;
+            transition:box-shadow 0.15s;
+        }
+
+        .back-btn:hover
+        {
+            box-shadow:4px 4px 7px #444444;
+            background:#2f2db0;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="title">Community Sports Club</div>
+</header>
+
+<div class="container">
+
+    <div class="match-name" id="matchTitle">Match Details</div>
+
+    <div class="details" id="matchDate"></div>
+    <div class="details" id="matchVenue"></div>
+    <div class="details" id="matchTime"></div>
+
+    <button class="back-btn" onclick="goBack()">Back to Upcoming Matches</button>
+
+</div>
+
+<script>
+
+const params = new URLSearchParams(window.location.search);
+const match = params.get("match");
+
+if(match === "srh-rcb")
+{
+    document.getElementById("matchTitle").innerText = "SRH vs RCB";
+    document.getElementById("matchDate").innerText = "Date: 22 May";
+    document.getElementById("matchVenue").innerText = "Venue: Rajiv Gandhi International Stadium";
+    document.getElementById("matchTime").innerText = "Time: 7:30 PM";
+}
+
+else if(match === "mi-csk")
+{
+    document.getElementById("matchTitle").innerText = "MI vs CSk";
+    document.getElementById("matchDate").innerText = "Date: 23 April";
+    document.getElementById("matchVenue").innerText = "Venue: Wankhede Stadium";
+    document.getElementById("matchTime").innerText = "Time: 7:30 PM";
+}
+
+else if(match === "pbks-rr")
+{
+    document.getElementById("matchTitle").innerText = "PBKS vs RR";
+    document.getElementById("matchDate").innerText = "Date: 28 April";
+    document.getElementById("matchVenue").innerText = "Venue: Mullanpur Stadium";
+    document.getElementById("matchTime").innerText = "Time: 7:30 PM";
+}
+else if(match === "srh-kkr")
+{
+    document.getElementById("matchTitle").innerText = "SRH vs KKR";
+    document.getElementById("matchDate").innerText = "Date: 3 May";
+    document.getElementById("matchVenue").innerText = "Venue: Rajiv Gandhi International Stadium";
+    document.getElementById("matchTime").innerText = "Time: 7:30 PM";
+}
+
+function goBack()
+{
+    window.location.href = "index.html";
+}
+
+</script>
+
+</body>
+</html>

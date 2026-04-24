@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Player Profile</title>
+
+<style>
+
+body
+{
+  font-family: Arial;
+  margin:0;
+  background:linear-gradient(135deg,#B33C86,#190E4F);
+  color:white;
+}
+
+/* header */
+
+header
+{
+  height:80px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:28px;
+  font-weight:bold;
+}
+
+/* profile card */
+
+.profile-container
+{
+  display:flex;
+  justify-content:center;
+  margin-top:40px;
+}
+
+.profile-card
+{
+  background:white;
+  color:black;
+  width:350px;
+  padding:20px;
+  border-radius:15px;
+  text-align:center;
+  box-shadow:0px 5px 15px rgba(0,0,0,0.3);
+}
+
+.profile-card img
+{
+  width:200px;
+  border-radius:10px;
+}
+
+/* player info */
+
+.player-name
+{
+  font-size:24px;
+  margin-top:10px;
+  font-weight:bold;
+}
+
+.player-role
+{
+  color:gray;
+  margin-bottom:15px;
+}
+
+/* stats section */
+
+.stats
+{
+  text-align:left;
+  margin-top:15px;
+}
+
+.stats p
+{
+  margin:6px 0;
+}
+
+/* back button */
+
+.back-btn
+{
+  margin-top:20px;
+  padding:10px 20px;
+  border:none;
+  background:#1e22c7;
+  color:white;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.back-btn:hover
+{
+  background:#00008b;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+Community Sports Club
+</header>
+
+<div class="profile-container">
+
+<div class="profile-card">
+
+<img src="images/klr.jpeg">
+
+<div class="player-name">
+KL Rahul
+</div>
+
+<div class="player-role">
+Batter-Wicket Keeper
+</div>
+
+<div class="stats">
+
+<p><b>Matches:</b> 150+</p>
+<p><b>Runs:</b> 5000+</p>
+<p><b>Wickets:</b> 0</p>
+<p><b>Country:</b> India</p>
+
+</div>
+
+<button class="back-btn"
+onclick="goBack()">
+Back
+</button>
+
+</div>
+
+</div>
+
+<script>
+
+function goBack()
+{
+  window.location.href="players.html";
+}
+
+</script>
+
+</body>
+</html>
